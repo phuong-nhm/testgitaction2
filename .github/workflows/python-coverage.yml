@@ -9,7 +9,7 @@ permissions:
 
 jobs:
     python-coverage:
-        runs-on: unbutu-latest
+        runs-on: ubutu-latest
         steps:
             - name: Checkout Code
               uses: actions/checkout@v4
